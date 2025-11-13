@@ -1,4 +1,4 @@
-# 🔐 Auto-Login & Password-less Sudo Enabler for Kali Linux
+# Auto-Login & Password-less Sudo Enabler for Kali Linux
 
 This repository contains a Bash automation script designed for **Kali Linux lab environments**, allowing you to:
 
