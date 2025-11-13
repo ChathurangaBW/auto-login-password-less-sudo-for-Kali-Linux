@@ -28,3 +28,55 @@ This script is intended only for lab use. Auto-login and password-less sudo shou
 ✔ Fully automated, no manual interaction
 
 ✔ Ideal for VM lab builds, test environments, and automation tools
+
+🛠️ How to Use
+
+Clone the repository:
+
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+
+
+Run the script:
+
+sudo bash kali-autologin-sudo.sh
+
+
+Reboot:
+
+reboot
+
+📌 Requirements
+
+Kali Linux (any recent version)
+
+Root privileges
+
+Default user: kali
+
+Default password: kali
+
+⚡ Use Cases
+
+Automated VM setups
+
+Pentesting lab environments
+
+MCP testing
+
+CI/CD test images
+
+Fast workstation provisioning
+
+Custom ISO builds
+
+🛑 Disclaimer
+
+This project is for educational, testing, and lab research.
+Do NOT use it on:
+
+Production machines
+
+Shared computers
+
+Systems containing sensitive data
